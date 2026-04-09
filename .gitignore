@@ -1,0 +1,11 @@
+# 大文件与本地产物（勿提交）
+ckpt/
+InternVL2-2B/
+*.tar.gz
+build/
+**/build/
+*.egg-info/
+**/.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
